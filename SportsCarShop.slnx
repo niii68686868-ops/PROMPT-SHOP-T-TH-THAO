@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SportsCarShop.Application/SportsCarShop.Application.csproj" />
+  <Project Path="SportsCarShop.Domain/SportsCarShop.Domain.csproj" />
+  <Project Path="SportsCarShop.Infrastructure/SportsCarShop.Infrastructure.csproj" />
+  <Project Path="SportsCarShop.Web/SportsCarShop.Web.csproj" />
+</Solution>
